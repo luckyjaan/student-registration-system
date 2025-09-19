@@ -1,0 +1,88 @@
+/* App.css - professional UI styling (no dependencies) */
+
+:root{
+  --bg:#f3f6fb;
+  --card:#ffffff;
+  --muted:#6b7280;
+  --accent:#2563eb;
+  --accent-2:#f59e0b;
+  --danger:#dc2626;
+  --text:#0f172a;
+  --soft:#eef2ff;
+  --glass: rgba(255,255,255,0.6);
+  --radius:12px;
+  --shadow: 0 6px 18px rgba(15,23,42,0.08);
+}
+
+*{box-sizing:border-box}
+body,html,#root{height:100%; margin:0; font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;}
+.app-root{min-height:100vh; background:linear-gradient(180deg,var(--bg),#e9eff8); color:var(--text)}
+
+/* Header */
+.app-header{background:linear-gradient(90deg,var(--accent),#1e40af); padding:28px 16px; color:white; border-bottom-left-radius:20px; border-bottom-right-radius:20px; box-shadow: 0 8px 30px rgba(37,99,235,0.12);}
+.app-header-inner{max-width:1100px;margin:auto}
+.app-header h1{margin:0; font-size:22px; letter-spacing:0.2px}
+.app-header .muted{opacity:0.9; margin-top:6px; color:rgba(255,255,255,0.9); font-size:13px}
+
+/* container */
+.container{max-width:1100px; margin:20px auto; padding:12px;}
+.grid{display:grid; grid-template-columns: 1fr 1.2fr; gap:18px; align-items:start;}
+.col.left{min-width:240px}
+.col.right{}
+
+/* cards */
+.card{background:var(--card); border-radius:var(--radius); padding:18px; box-shadow:var(--shadow); border:1px solid rgba(15,23,42,0.03)}
+.card h2{margin:0 0 12px 0; font-size:18px}
+
+/* forms */
+.form-row{display:flex; gap:10px; align-items:center; margin-bottom:8px}
+.form-grid{display:grid; grid-template-columns: 1fr 1fr auto; gap:10px; align-items:center; margin-bottom:10px}
+.input, .select{padding:10px 12px; border-radius:8px; border:1px solid #e6e9ef; background:white; font-size:14px; color:var(--text); width:100%}
+.select{appearance:none}
+.select-sm{padding:8px 10px; border-radius:8px; font-size:13px}
+.actions{display:flex; gap:8px}
+.btn{background:var(--accent); color:white; border:none; padding:9px 12px; border-radius:8px; cursor:pointer; font-weight:600; box-shadow:0 4px 10px rgba(37,99,235,0.08)}
+.btn:hover{transform:translateY(-1px)}
+.btn-ghost{background:transparent; border:1px solid #e6e9ef; color:var(--text); padding:8px 10px}
+.btn-green{background:#10b981}
+.btn-yellow{background:var(--accent-2); color:white}
+.btn-indigo{background:#4338ca}
+.btn-danger{background:var(--danger); color:white}
+.btn-sm{background:#f3f4f6; border:1px solid #e6e9ef; padding:6px 8px; border-radius:6px; cursor:pointer}
+.btn-sm:hover{filter:brightness(0.98)}
+
+/* lists */
+.list{margin-top:12px; padding:0; list-style:none}
+.list-row{display:flex; justify-content:space-between; align-items:center; padding:10px; border-radius:8px; border:1px solid rgba(15,23,42,0.03); margin-bottom:8px; background:linear-gradient(180deg,#ffffff,#fbfdff)}
+.row-actions{display:flex; gap:8px; align-items:center}
+.muted{color:var(--muted)}
+.small{font-size:13px}
+
+/* offerings */
+.offerings{margin-top:10px; display:flex; flex-direction:column; gap:10px}
+.offering-row{display:flex; justify-content:space-between; align-items:center; padding:12px; border-radius:10px; border:1px solid rgba(15,23,42,0.04); background:linear-gradient(180deg,#ffffff,#fcfdff)}
+.offer-title{font-weight:600}
+
+/* registrations */
+.reg-card{border-radius:10px; border:1px solid rgba(15,23,42,0.04); padding:12px; margin-bottom:10px; background:linear-gradient(180deg,#ffffff,#fcfeff)}
+.reg-header{display:flex; justify-content:space-between; align-items:center; margin-bottom:8px}
+.reg-body{display:flex; flex-direction:column; gap:8px}
+.reg-row{display:flex; justify-content:space-between; align-items:center; padding:8px; border-radius:8px; background:#fbfbfd}
+.reg-name{font-weight:600}
+
+/* modal */
+.modal-backdrop{position:fixed; inset:0; display:flex; align-items:center; justify-content:center; background:rgba(2,6,23,0.5); z-index:50}
+.modal-card{background:white; padding:18px; border-radius:12px; width:320px; box-shadow:var(--shadow)}
+.modal-title{margin:0 0 6px 0}
+.modal-message{margin:0 0 12px 0}
+.modal-actions{display:flex; justify-content:flex-end; gap:8px}
+
+/* footer */
+.footer{max-width:1100px; margin:20px auto; padding:8px; color:var(--muted); text-align:center; font-size:13px}
+
+/* responsive */
+@media (max-width:900px){
+  .grid{grid-template-columns: 1fr; }
+  .form-grid{grid-template-columns: 1fr; }
+  .app-header{padding:18px}
+}
